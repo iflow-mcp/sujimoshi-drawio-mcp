@@ -1,5 +1,5 @@
 {
-  "name": "drawio-mcp",
+  "name": "@iflow-mcp/sujimoshi_drawio-mcp",
   "version": "0.0.0-auto",
   "description": "MCP server for generating draw.io diagrams using mxgraph. Create and manage diagrams programmatically with VSCode compatibility.",
   "main": "dist/index.js",
